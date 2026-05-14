@@ -1,0 +1,273 @@
+/* style.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#e9e0d5;
+  color:#4e4036;
+  font-family:'Montserrat', sans-serif;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+/* HERO */
+
+.hero{
+  height:100vh;
+  background:
+    linear-gradient(rgba(60,45,35,0.45), rgba(60,45,35,0.45)),
+    url('37b1a3fe280cdd70404dcf6f46826d83.jpg');
+  background-size:cover;
+  background-position:center;
+  color:white;
+  display:flex;
+  flex-direction:column;
+}
+
+/* NAVIGATION */
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:30px 70px;
+}
+
+.logo{
+  font-size:34px;
+  font-family:'Cormorant Garamond', serif;
+  letter-spacing:2px;
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+  gap:30px;
+}
+
+nav a{
+  text-decoration:none;
+  color:white;
+  transition:0.3s;
+  font-size:16px;
+}
+
+nav a:hover{
+  color:#d6b89a;
+}
+
+/* HERO CONTENT */
+
+.hero-content{
+  margin:auto;
+  text-align:center;
+  max-width:700px;
+  padding:20px;
+}
+
+.hero-content h2{
+  font-size:68px;
+  font-family:'Cormorant Garamond', serif;
+  margin-bottom:20px;
+}
+
+.hero-content p{
+  font-size:18px;
+  line-height:1.7;
+  margin-bottom:35px;
+}
+
+.btn{
+  display:inline-block;
+  padding:15px 35px;
+  background:#b79d84;
+  color:white;
+  text-decoration:none;
+  border-radius:40px;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#8c7560;
+}
+
+/* ABOUT */
+
+.about{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:60px;
+  padding:100px 10%;
+  flex-wrap:wrap;
+}
+
+.about .text{
+  flex:1;
+  min-width:300px;
+}
+
+.about h2{
+  font-size:50px;
+  margin-bottom:25px;
+  font-family:'Cormorant Garamond', serif;
+}
+
+.about p{
+  margin-bottom:20px;
+  line-height:1.8;
+  font-size:17px;
+}
+
+.about .image{
+  flex:1;
+  min-width:300px;
+}
+
+.about img{
+  width:100%;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* ALBUMS */
+
+.albums{
+  padding:100px 10%;
+  background:#d8cdc0;
+  text-align:center;
+}
+
+.albums h2{
+  font-size:55px;
+  margin-bottom:50px;
+  font-family:'Cormorant Garamond', serif;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+  gap:30px;
+}
+
+.card{
+  background:#f5eee6;
+  padding:35px;
+  border-radius:20px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card h3{
+  font-size:28px;
+  margin-bottom:15px;
+  font-family:'Cormorant Garamond', serif;
+}
+
+.card p{
+  line-height:1.7;
+}
+
+/* GALLERY */
+
+.gallery{
+  padding:100px 10%;
+}
+
+.gallery h2{
+  text-align:center;
+  font-size:55px;
+  margin-bottom:50px;
+  font-family:'Cormorant Garamond', serif;
+}
+
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+  gap:20px;
+}
+
+.gallery-grid img{
+  width:100%;
+  height:320px;
+  object-fit:cover;
+  border-radius:20px;
+  transition:0.4s;
+}
+
+.gallery-grid img:hover{
+  transform:scale(1.03);
+}
+
+/* MUSIC */
+
+.music{
+  background:#c9bbab;
+  padding:100px 10%;
+  text-align:center;
+}
+
+.music h2{
+  font-size:55px;
+  margin-bottom:25px;
+  font-family:'Cormorant Garamond', serif;
+}
+
+.music p{
+  max-width:700px;
+  margin:auto;
+  line-height:1.8;
+  font-size:18px;
+}
+
+.quote{
+  margin-top:40px;
+  font-size:30px;
+  font-family:'Cormorant Garamond', serif;
+  color:#5d4b3e;
+}
+
+/* FOOTER */
+
+footer{
+  background:#5a4a3f;
+  color:white;
+  text-align:center;
+  padding:25px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+  nav{
+    flex-direction:column;
+    gap:20px;
+    padding:30px;
+  }
+
+  nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  .hero-content h2{
+    font-size:48px;
+  }
+
+  .about{
+    padding:70px 7%;
+  }
+
+}
